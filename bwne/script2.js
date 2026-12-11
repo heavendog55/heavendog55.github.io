@@ -163,7 +163,7 @@ async function clipboard(text) {
        
     }
     var firstInst = true;
-    let socket = io("https://noobie.up.railway.app")
+    let socket = io("wss://noobie.wasmer.app")
     //delete io;
     let error_id = "error_disconnect";
     let level = 0;
